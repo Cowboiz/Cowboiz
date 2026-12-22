@@ -14,12 +14,12 @@ function projectVisual(kind) {
     const side = add(element('div','mini-side'),element('i'),element('i'),element('i'),element('i'));
     const chat = add(element('div','mini-chat'),element('div','bubble user','Query local documents…'),element('div','bubble bot','Retrieving context'));
     add(window,top,add(element('div','mini-body'),side,chat)); visual.append(window);
-  } else if (kind === 'loyalty') {
-    const card = element('div','loyalty-card');
-    const stamps = element('div','stamp-grid');
-    for (let i=0;i<10;i++) stamps.append(element('div','stamp'+(i<7?' filled':''),i<7?'✓':String(i+1)));
-    add(card,add(element('div','loyalty-title'),element('span','','LOYALTY CARD'),element('span','','07/10')),stamps);
-    visual.append(card);
+  } else if (kind === 'projectmatch') {
+    const window = element('div','mini-window');
+    const top = add(element('div','mini-top'),element('span','','ProjectMatch'),element('span','','● CURATED'));
+    const side = add(element('div','mini-side'),element('i'),element('i'),element('i'),element('i'));
+    const flow = add(element('div','mini-chat'),element('div','bubble user','Request → Review'),element('div','bubble bot','Match → Engagement'));
+    add(window,top,add(element('div','mini-body'),side,flow)); visual.append(window);
   } else visual.append(element('div','core-logo','<>'));
   visual.append(element('span','visual-caption','Concept illustration'));
   return visual;

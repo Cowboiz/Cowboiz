@@ -90,26 +90,31 @@
       "visual": "localmind"
     },
     {
-      "id": "loyalty",
-      "name": "LoyaltyCard",
+      "id": "projectmatch",
+      "name": "ProjectMatch",
       "category": "Software",
-      "status": "Learning project",
+      "status": "In development",
       "featured": false,
-      "description": "A C++ object-oriented exercise modeling a simple drink loyalty card and reward redemption.",
-      "problem": "Model a loyalty card whose state stays valid as purchases and reward redemptions occur.",
-      "approach": "Encapsulate the stamp count and redemption rules in a focused class; use the exercise to practice constructors, methods and object state.",
+      "description": "A curated digital-project matching platform that connects requesters with reviewed providers through an operator-managed workflow.",
+      "problem": "Finding a suitable provider through an open bidding process can be noisy. ProjectMatch explores a curated alternative where legitimate requests are reviewed before matching.",
+      "approach": "Build a full-stack Next.js application with requester and provider flows, authenticated engagement actions, and Supabase-backed persistence. Validate inputs and enforce participant-specific state transitions.",
       "highlights": [
-        "Class design and encapsulation",
-        "State transitions and business rules",
-        "C++ fundamentals"
+        "Project request intake, operator review and curated provider matching",
+        "Authenticated engagement actions for work start, deliverables, completion, disputes and feedback",
+        "Supabase/PostgreSQL persistence with participant authorization and state checks",
+        "Zod validation; Vitest and Playwright testing configured"
       ],
       "stack": [
-        "C++",
-        "OOP"
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Supabase",
+        "PostgreSQL",
+        "Tailwind CSS"
       ],
-      "repoUrl": "",
+      "repoUrl": "https://github.com/Cowboiz/Upwork_project",
       "demoUrl": "",
-      "visual": "loyalty"
+      "visual": "projectmatch"
     }
   ],
   "notes": [

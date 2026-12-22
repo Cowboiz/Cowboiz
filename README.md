@@ -12,7 +12,7 @@ I'm exploring local-first AI, backend engineering and practical developer tools 
 ## Featured work
 
 - **LocalMind** — A local-first AI assistant for coding and private document workflows, designed to run on a personal machine. *(In development)*
-- **LoyaltyCard** — A C++ object-oriented exercise modeling a simple drink loyalty card and reward redemption. *(Learning project)*
+- **[ProjectMatch](https://github.com/Cowboiz/Upwork_project)** — A curated digital-project matching platform that connects requesters with reviewed providers through an operator-managed workflow. *(In development)*
 
 ## Toolkit
 
