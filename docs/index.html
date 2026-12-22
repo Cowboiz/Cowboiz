@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Nguyen Van Tai — Software Engineer / AI Developer. Explore projects, technical skills and engineering notes.">
+<meta name="theme-color" content="#0b0b0d">
+<title>Nguyen Van Tai — Software Engineer / AI Developer</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="shell nav-wrap">
+    <a href="#home" class="brand" aria-label="Home"><span class="brand-mark">NT<span>.</span></span><span class="brand-name">Cowboiz</span></a>
+    <nav aria-label="Main navigation" id="nav"><a href="#work">Work</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#notes">Notes</a></nav>
+    <a class="nav-github" data-github href="https://github.com/Cowboiz" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main">
+  <section id="home" class="hero shell">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="signal"></span><span id="role">Software Engineer / AI Developer</span></div>
+      <h1 id="name">Nguyen Van Tai<span>.</span></h1>
+      <p class="hero-tagline" id="tagline">I build software that makes complex work simpler.</p>
+      <p class="muted hero-intro" id="intro">Exploring local-first AI, backend engineering and practical developer tools.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+        <a class="button secondary" data-github href="https://github.com/Cowboiz" target="_blank" rel="noopener noreferrer">View GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-meta"><span id="location">Vietnam</span><span class="meta-line"></span><span>Building & learning</span></div>
+    </div>
+    <div class="hero-visual" aria-label="Conceptual visual of a local AI assistant">
+      <div class="visual-top"><div class="window-controls"><i></i><i></i><i></i></div><span>localmind / architecture</span></div>
+      <div class="visual-core">
+        <div class="core-orbit orbit-outer"></div><div class="core-orbit orbit-inner"></div>
+        <div class="orbit-node node-a"></div><div class="orbit-node node-b"></div><div class="orbit-node node-c"></div>
+        <div class="core-logo"><span>LM</span><i></i></div>
+        <div class="node-label label-a">CHAT</div><div class="node-label label-b">MODEL</div><div class="node-label label-c">RAG</div>
+      </div>
+      <div class="visual-bottom"><span><i class="signal"></i> LOCAL-FIRST AI</span><span>01 / CURRENT PROJECT</span></div>
+    </div>
+  </section>
+  <section id="work" class="section shell">
+    <div class="section-head"><div><div class="eyebrow">Selected work</div><h2>Projects<span>.</span></h2></div><p>Things I'm building, experimenting with, and learning from.</p></div>
+    <div id="filters" class="filters" aria-label="Filter projects"></div>
+    <div id="projects" class="project-grid" aria-live="polite"><p class="muted">Loading projects…</p></div>
+  </section>
+  <section id="about" class="section shell">
+    <div class="section-head"><div><div class="eyebrow">The engineer</div><h2>About me<span>.</span></h2></div><p>My interests and the way I approach building software.</p></div>
+    <div class="about-grid">
+      <div class="about-copy" id="about-copy"></div>
+      <div class="focus-panel"><h3>Current focus</h3><div id="focus"></div><div class="mono-footer"><span class="signal"></span> WORK IN PROGRESS</div></div>
+    </div>
+  </section>
+  <section id="skills" class="section shell">
+    <div class="section-head"><div><div class="eyebrow">Toolbox</div><h2>Skills<span>.</span></h2></div><p>Technologies I use and concepts I am actively developing.</p></div>
+    <div class="skill-grid" id="skill-grid"></div>
+  </section>
+  <section id="activity" class="section shell">
+    <div class="section-head"><div><div class="eyebrow">Open source</div><h2>GitHub activity<span>.</span></h2></div><a class="text-link" data-github href="https://github.com/Cowboiz" target="_blank" rel="noopener noreferrer">View profile ↗</a></div>
+    <div class="activity-panel"><div id="stats" class="stats" aria-live="polite"></div><div id="activity-status" class="activity-status">Public repository data is updated by GitHub Actions.</div><div id="repo-list"></div></div>
+  </section>
+  <section id="notes" class="section shell">
+    <div class="section-head"><div><div class="eyebrow">Learning journal</div><h2>Technical notes<span>.</span></h2></div><p>Topics I'm working through and documenting.</p></div><div id="notes-list" class="notes-list"></div>
+  </section>
+  <section class="contact shell" id="contact"><div><div class="eyebrow">Connect</div><h2>Let's build something<span>.</span></h2><p class="muted">Follow my projects and reach out through GitHub.</p></div><div class="hero-actions" id="contact-links"><a class="button primary" data-github href="https://github.com/Cowboiz" target="_blank" rel="noopener noreferrer">Connect on GitHub ↗</a></div></section>
+</main>
+<footer class="shell footer"><span>© <span id="year"></span> <span id="footer-name">Nguyen Van Tai</span></span><span>Built for the web. Always iterating.</span><a href="#home">Back to top ↑</a></footer>
+<dialog id="project-dialog"><div class="modal-head"><span class="eyebrow">Project overview</span><button type="button" id="close-dialog" class="close" aria-label="Close project details">×</button></div><div id="dialog-body"></div></dialog>
+<noscript><div class="shell status-box">JavaScript is required to display the project catalogue. You can still visit <a href="https://github.com/Cowboiz">GitHub</a>.</div></noscript>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>

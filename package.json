@@ -1,0 +1,1 @@
+{"name":"cowboiz-profile-and-portfolio","private":true,"type":"module","scripts":{"generate":"node scripts/generate-profile.mjs","sync":"node scripts/sync-github.mjs","check":"node --check docs/assets/app.js && node --check scripts/generate-profile.mjs && node --check scripts/sync-github.mjs"}}

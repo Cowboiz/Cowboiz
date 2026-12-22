@@ -1,0 +1,133 @@
+{
+  "name": "Nguyen Van Tai",
+  "username": "Cowboiz",
+  "initials": "NT",
+  "role": "Software Engineer / AI Developer",
+  "location": "Vietnam",
+  "tagline": "I build software that makes complex work simpler.",
+  "intro": "I'm exploring local-first AI, backend engineering and practical developer tools — with an emphasis on reliable systems, thoughtful architecture and continuous learning.",
+  "siteUrl": "https://cowboiz.github.io/Cowboiz/",
+  "githubUrl": "https://github.com/Cowboiz",
+  "email": "",
+  "linkedinUrl": "",
+  "resumeUrl": "",
+  "about": [
+    "I enjoy understanding how software works beneath the interface, from APIs and data flows to testing, deployment and the integration of language models.",
+    "My current focus is LocalMind, a local-first AI assistant. I use it as a hands-on way to learn retrieval, model integration, backend design, and multi-agent development workflows."
+  ],
+  "focus": [
+    "Local-first AI",
+    "Software architecture",
+    "Reliable developer tooling"
+  ],
+  "skills": [
+    {
+      "title": "AI & LLM",
+      "description": "Local models, retrieval and intelligent workflows.",
+      "items": [
+        "Ollama",
+        "RAG",
+        "LLM integration",
+        "Multi-agent workflows"
+      ]
+    },
+    {
+      "title": "Backend",
+      "description": "APIs, persistence and maintainable services.",
+      "items": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "REST APIs"
+      ]
+    },
+    {
+      "title": "Frontend & languages",
+      "description": "Building interfaces and strengthening fundamentals.",
+      "items": [
+        "JavaScript",
+        "HTML / CSS",
+        "C++",
+        "OOP"
+      ]
+    },
+    {
+      "title": "Engineering practices",
+      "description": "Version control, quality gates and automation.",
+      "items": [
+        "Git / GitHub",
+        "Git worktrees",
+        "pytest",
+        "Ruff / mypy"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "localmind",
+      "name": "LocalMind",
+      "category": "AI",
+      "status": "In development",
+      "featured": true,
+      "description": "A local-first AI assistant for coding and private document workflows, designed to run on a personal machine.",
+      "problem": "Developer tools and document assistants often depend on cloud services. LocalMind explores a more controlled, local-first approach.",
+      "approach": "Build a modular backend with a chat interface, local model integration, document retrieval and explicit testing. Separate development tasks across Git worktrees and coding agents.",
+      "highlights": [
+        "Local LLM integration using Ollama",
+        "Conversation management and persistence",
+        "Retrieval-augmented generation (RAG)",
+        "Multi-agent engineering workflow and automated tests"
+      ],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "JavaScript",
+        "Ollama"
+      ],
+      "repoUrl": "",
+      "demoUrl": "",
+      "visual": "localmind"
+    },
+    {
+      "id": "loyalty",
+      "name": "LoyaltyCard",
+      "category": "Software",
+      "status": "Learning project",
+      "featured": false,
+      "description": "A C++ object-oriented exercise modeling a simple drink loyalty card and reward redemption.",
+      "problem": "Model a loyalty card whose state stays valid as purchases and reward redemptions occur.",
+      "approach": "Encapsulate the stamp count and redemption rules in a focused class; use the exercise to practice constructors, methods and object state.",
+      "highlights": [
+        "Class design and encapsulation",
+        "State transitions and business rules",
+        "C++ fundamentals"
+      ],
+      "stack": [
+        "C++",
+        "OOP"
+      ],
+      "repoUrl": "",
+      "demoUrl": "",
+      "visual": "loyalty"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Local-first AI systems",
+      "description": "Exploring how local inference, retrieval and application layers fit together.",
+      "topic": "AI / architecture",
+      "url": ""
+    },
+    {
+      "title": "Engineering with coding agents",
+      "description": "Learning how Git worktrees, review and tests support parallel development.",
+      "topic": "Workflow / quality",
+      "url": ""
+    }
+  ],
+  "excludeRepositories": [
+    "demo",
+    "Cowboiz"
+  ]
+}
