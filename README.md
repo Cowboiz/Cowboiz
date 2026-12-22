@@ -1,13 +1,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/header-dark.svg">
-  <img src="profile/header-light.svg" alt="Nguyen Van Tai — Software Engineer / AI Developer" width="100%">
+  <img src="profile/header-light.svg" alt="Nguyen Van Tai — Junior Full-Stack Developer | Backend & API Integration" width="100%">
 </picture>
 
 ## About me
 
-I'm exploring local-first AI, backend engineering and practical developer tools — with an emphasis on reliable systems, thoughtful architecture and continuous learning.
+Junior Full-Stack Developer with 1+ year of professional experience in C#/.NET backend development and Odoo ERP customization, complemented by hands-on full-stack web development and local-first AI projects.
 
-**Current focus:** Local-first AI · Software architecture · Reliable developer tooling
+**Current focus:** Backend engineering & API integration · Full-stack product development · Reliable systems & automated testing · Local-first AI & agent workflows
 
 ## Featured work
 
@@ -16,10 +16,14 @@ I'm exploring local-first AI, backend engineering and practical developer tools 
 
 ## Toolkit
 
-- **AI & LLM:** Ollama · RAG · LLM integration · Multi-agent workflows
-- **Backend:** Python · FastAPI · SQLite · REST APIs
-- **Frontend & languages:** JavaScript · HTML / CSS · C++ · OOP
-- **Engineering practices:** Git / GitHub · Git worktrees · pytest · Ruff / mypy
+- **Backend & API engineering:** C# · .NET / ASP.NET Core · Entity Framework Core · RESTful APIs · Microservices · Next.js Server Actions · Supabase RPC · API integration · Python / FastAPI
+- **Frontend & languages:** TypeScript · JavaScript · React · Next.js · HTML / CSS · C++ · OOP
+- **Databases & access control:** PostgreSQL · MySQL · SQL · Supabase · Redis · MongoDB · SQLite · RBAC · Row Level Security (RLS)
+- **Cloud & DevOps:** AWS S3 · AWS Lambda · Azure Blob Storage · Docker · Git / GitHub · GitLab · GitHub Actions · Vercel
+- **Testing & software quality:** Vitest · Playwright · pytest · Postman · Functional testing · Integration testing · Code review · Ruff / mypy
+- **ERP & engineering collaboration:** Odoo ERP customization · Workflow automation · Jira · Agile / Scrum · Git worktrees · Root-cause analysis
+- **AI & LLM projects:** Ollama · RAG · LLM integration · Multi-agent workflows
+- **AI-assisted development:** GitHub Copilot · OpenAI Codex · Claude Code
 
 ## GitHub activity
 

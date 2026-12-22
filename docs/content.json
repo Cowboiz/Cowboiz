@@ -2,28 +2,113 @@
   "name": "Nguyen Van Tai",
   "username": "Cowboiz",
   "initials": "NT",
-  "role": "Software Engineer / AI Developer",
+  "role": "Junior Full-Stack Developer | Backend & API Integration",
   "location": "Vietnam",
-  "tagline": "I build software that makes complex work simpler.",
-  "intro": "I'm exploring local-first AI, backend engineering and practical developer tools — with an emphasis on reliable systems, thoughtful architecture and continuous learning.",
+  "tagline": "I build reliable software, from backend services to intelligent applications.",
+  "intro": "Junior Full-Stack Developer with 1+ year of professional experience in C#/.NET backend development and Odoo ERP customization, complemented by hands-on full-stack web development and local-first AI projects.",
   "siteUrl": "https://cowboiz.github.io/Cowboiz/",
   "githubUrl": "https://github.com/Cowboiz",
   "email": "",
   "linkedinUrl": "",
   "resumeUrl": "",
   "about": [
-    "I enjoy understanding how software works beneath the interface, from APIs and data flows to testing, deployment and the integration of language models.",
-    "My current focus is LocalMind, a local-first AI assistant. I use it as a hands-on way to learn retrieval, model integration, backend design, and multi-agent development workflows."
+    "With professional experience in C#/.NET backend development at FPT Software and Odoo ERP customization at XBOSS, I have worked on RESTful APIs, relational data, integrations, cloud storage, and debugging within Agile teams.",
+    "I build full-stack applications with Next.js, React, TypeScript, Supabase and PostgreSQL, focusing on maintainable backend design, access control, workflow automation and automated quality gates.",
+    "My personal projects, ProjectMatch and LocalMind, let me explore end-to-end product development and local-first AI. I use AI-assisted development tools with an emphasis on reviewing, testing and validating generated code."
   ],
   "focus": [
-    "Local-first AI",
-    "Software architecture",
-    "Reliable developer tooling"
+    "Backend engineering & API integration",
+    "Full-stack product development",
+    "Reliable systems & automated testing",
+    "Local-first AI & agent workflows"
   ],
   "skills": [
     {
-      "title": "AI & LLM",
-      "description": "Local models, retrieval and intelligent workflows.",
+      "title": "Backend & API engineering",
+      "description": "Professional .NET backend work and hands-on API integrations.",
+      "items": [
+        "C#",
+        ".NET / ASP.NET Core",
+        "Entity Framework Core",
+        "RESTful APIs",
+        "Microservices",
+        "Next.js Server Actions",
+        "Supabase RPC",
+        "API integration",
+        "Python / FastAPI"
+      ]
+    },
+    {
+      "title": "Frontend & languages",
+      "description": "Full-stack web interfaces and programming fundamentals.",
+      "items": [
+        "TypeScript",
+        "JavaScript",
+        "React",
+        "Next.js",
+        "HTML / CSS",
+        "C++",
+        "OOP"
+      ]
+    },
+    {
+      "title": "Databases & access control",
+      "description": "Relational data, database design and application authorization.",
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "SQL",
+        "Supabase",
+        "Redis",
+        "MongoDB",
+        "SQLite",
+        "RBAC",
+        "Row Level Security (RLS)"
+      ]
+    },
+    {
+      "title": "Cloud & DevOps",
+      "description": "Cloud services, deployment and CI/CD workflows.",
+      "items": [
+        "AWS S3",
+        "AWS Lambda",
+        "Azure Blob Storage",
+        "Docker",
+        "Git / GitHub",
+        "GitLab",
+        "GitHub Actions",
+        "Vercel"
+      ]
+    },
+    {
+      "title": "Testing & software quality",
+      "description": "Debugging, automated tests, integration checks and review.",
+      "items": [
+        "Vitest",
+        "Playwright",
+        "pytest",
+        "Postman",
+        "Functional testing",
+        "Integration testing",
+        "Code review",
+        "Ruff / mypy"
+      ]
+    },
+    {
+      "title": "ERP & engineering collaboration",
+      "description": "Business workflow implementation and Agile delivery.",
+      "items": [
+        "Odoo ERP customization",
+        "Workflow automation",
+        "Jira",
+        "Agile / Scrum",
+        "Git worktrees",
+        "Root-cause analysis"
+      ]
+    },
+    {
+      "title": "AI & LLM projects",
+      "description": "Personal projects exploring local inference and retrieval.",
       "items": [
         "Ollama",
         "RAG",
@@ -32,33 +117,12 @@
       ]
     },
     {
-      "title": "Backend",
-      "description": "APIs, persistence and maintainable services.",
+      "title": "AI-assisted development",
+      "description": "Agent-assisted coding with review, testing and validation.",
       "items": [
-        "Python",
-        "FastAPI",
-        "SQLite",
-        "REST APIs"
-      ]
-    },
-    {
-      "title": "Frontend & languages",
-      "description": "Building interfaces and strengthening fundamentals.",
-      "items": [
-        "JavaScript",
-        "HTML / CSS",
-        "C++",
-        "OOP"
-      ]
-    },
-    {
-      "title": "Engineering practices",
-      "description": "Version control, quality gates and automation.",
-      "items": [
-        "Git / GitHub",
-        "Git worktrees",
-        "pytest",
-        "Ruff / mypy"
+        "GitHub Copilot",
+        "OpenAI Codex",
+        "Claude Code"
       ]
     }
   ],
