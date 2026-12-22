@@ -28,7 +28,7 @@ I'm exploring local-first AI, backend engineering and practical developer tools 
   <img src="profile/metrics-light.svg" alt="Public GitHub repository activity" width="100%">
 </picture>
 
-Metrics will appear after the first successful automated sync.
+Public, non-fork repositories only. Automatically refreshed.
 
 ## Connect
 
