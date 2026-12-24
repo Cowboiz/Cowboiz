@@ -1,13 +1,20 @@
 {
   "available": true,
-  "updatedAt": "2026-12-23T00:00:00Z",
-  "publicRepos": 3,
+  "updatedAt": "2026-12-24T00:00:00Z",
+  "publicRepos": 4,
   "stars": 0,
   "languages": [
     "JavaScript",
     "TypeScript"
   ],
   "repos": [
+    {
+      "name": "CUN-Ecommerce",
+      "url": "https://github.com/Cowboiz/CUN-Ecommerce",
+      "description": "A multi-vendor e-commerce marketplace built with Java, Spring Boot, React, TypeScript, PostgreSQL, and a modular monolith architecture.",
+      "language": null,
+      "stars": 0
+    },
     {
       "name": "Upwork_project",
       "url": "https://github.com/Cowboiz/Upwork_project",
