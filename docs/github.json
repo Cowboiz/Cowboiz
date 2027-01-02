@@ -1,14 +1,22 @@
 {
   "available": true,
-  "updatedAt": "2027-01-01T00:00:00Z",
-  "publicRepos": 4,
+  "updatedAt": "2027-01-02T00:00:00Z",
+  "publicRepos": 5,
   "stars": 0,
   "languages": [
     "Java",
     "JavaScript",
+    "Python",
     "TypeScript"
   ],
   "repos": [
+    {
+      "name": "LocalMind",
+      "url": "https://github.com/Cowboiz/LocalMind",
+      "description": "Local-first agentic AI assistant for document processing and coding assistance, developed using MCP-based multi-agent orchestration.",
+      "language": "Python",
+      "stars": 0
+    },
     {
       "name": "CUN-Ecommerce",
       "url": "https://github.com/Cowboiz/CUN-Ecommerce",
